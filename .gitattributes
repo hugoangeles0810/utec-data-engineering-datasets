@@ -1,0 +1,2 @@
+# Preservar los bytes originales de los CSV crudos (no normalizar line endings).
+datasets/**/raw/*.csv -text
